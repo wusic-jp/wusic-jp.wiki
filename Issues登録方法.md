@@ -2,4 +2,8 @@
 
 ## 登録方法
 
-<img src="/wusic-jp/wusic-jp/wiki/img/issueUpdate_001.PNG" width="700">
+- `issues`を押下
+<img src="/wusic-jp/wusic-jp/wiki/img/issuesUpdate_001.PNG" width="700">
+
+- `New issue`を
+<img src="/wusic-jp/wusic-jp/wiki/img/issuesUpdate_002.PNG" width="700">
