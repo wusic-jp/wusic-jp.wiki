@@ -1,4 +1,6 @@
 ## 概要
+- 以下を参考にしてください
+  - https://docs.github.com/ja/issues/tracking-your-work-with-issues/about-issues
 
 ## 登録方法
 
