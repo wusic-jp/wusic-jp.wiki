@@ -24,5 +24,5 @@
 - 反映方法は[サイト更新方法](https://github.com/wusic-jp/wusic-jp/wiki/%E3%82%B5%E3%82%A4%E3%83%88%E6%9B%B4%E6%96%B0%E6%96%B9%E6%B3%95)を参考に実施
 - issueの内容を修正したら、そのissueは必ず閉じておきましょう
   - [問題の終了 - GitHub Enterprise Cloud Docs ](https://docs.github.com/ja/enterprise-cloud@latest/issues/tracking-your-work-with-issues/closing-an-issue)
-- pull request作成時、description内に「`close #[issue番号]`」を記載すると、pull requestがmargeされるタイミングで自動的に閉じることも可能です。
-  - 例）`close #1`
+  - pull request作成時、description内に「`close #[issue番号]`」を記載すると、pull requestがmargeされるタイミングで自動的に閉じることも可能です。
+    - 例）`close #1`
