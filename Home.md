@@ -8,7 +8,7 @@
 
 下図のように各種ツールを使ってWebサイトを構成しています。
 
-![img_composition](https://wusic.jp/img/img_composition.jpg)
+<img src="/wusic-jp/wusic-jp/wiki/img/img_composition.jpg" width="700">
 
 各ツールの役割については以下の通りです。
 
